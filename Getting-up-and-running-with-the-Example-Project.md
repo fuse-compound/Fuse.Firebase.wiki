@@ -34,8 +34,10 @@ If you want an overview of the JS API see [this wiki page](https://github.com/cb
 ## Kicking off the Firebase bit
 
 - Make yourself a Firebase account
+
 - Go to [the Firebase console](https://console.firebase.google.com/)
 ![](https://github.com/cbaggers/Fuse.Firebase/blob/master/docs/wikiResources/0.jpeg)
+
 - Create yourself a new project, name it `AuthExample`
 
 ## Add Android App
@@ -43,8 +45,10 @@ If you want an overview of the JS API see [this wiki page](https://github.com/cb
 - Click 'Add Firebase to your Android app' button
 
 ![](https://github.com/cbaggers/Fuse.Firebase/blob/master/docs/wikiResources/1.jpeg)
+
 - Set the package name to `com.apps.authexample`
-[https://github.com/cbaggers/Fuse.Firebase/blob/master/docs/wikiResources/2.jpeg]
+![](https://github.com/cbaggers/Fuse.Firebase/blob/master/docs/wikiResources/2.jpeg)
+
 - Set the 'Debug signing certificate SHA-1' to the debug sha1 you get from running:
   - in osx: `keytool -exportcert -list -v -alias androiddebugkey -keystore ~/.android/debug.keystore`
   - in windows: `keytool -exportcert -list -v -alias androiddebugkey -keystore %USERPROFILE%\.android\debug.keystore`
