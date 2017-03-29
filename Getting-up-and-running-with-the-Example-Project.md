@@ -14,7 +14,6 @@ You can find the example in the `AuthExample` folder. It contains:
 - MainView.js - The JS for the app
 - MainView.ux - The Super basic UI for our app
 - AndroidImpl.uxl - A little bootstrapping to get some files into the correct place in the build
-- generate_xml_from_google_services_json.py - a script to transform one of the firebase config files into xml format
 
 At this point it will not build, as we are missing a bunch of config files from firebase. We will have those soon :)
 
@@ -55,7 +54,6 @@ If you want an overview of the JS API see [this wiki page](https://github.com/cb
 - Save the config file & copy to your project directory next to the `unoproj`
 
 ![](https://github.com/cbaggers/Fuse.Firebase/blob/master/docs/wikiResources/3.jpeg)
-- run the `generate_xml_from_google_services_json.py` script to get make the `googleservices.xml` file
 - don't worry about the 'Add to build.gradle' step, we do that for you
 
 ## Add iOS App
