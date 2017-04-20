@@ -157,11 +157,11 @@ We are going to allow multiple accounts with the same email address for now. We 
 
 ### Build for Android
 
-Use: `fuse build -t=android -DGRADLE`
+Use: `fuse build -t=android -r`
 
 ### Build for iOS
 
-Use: `fuse build -t=iOS -DCOCOAPODS`
+Use: `fuse build -t=iOS -DCOCOAPODS -d`
 
 `Warning!`: The first build may take a crazy long time because of cocoapods.
 Trying building with `fuse build -t=iOS -DCOCOAPODS -vv` and you will probably see it is sitting at `Setting up CocoaPods master rep`. If so see this link for details http://stackoverflow.com/questions/21022638/pod-install-is-staying-on-setting-up-cocoapods-master-repo
