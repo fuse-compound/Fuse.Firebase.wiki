@@ -1,4 +1,3 @@
-# Fuse.Firebase
 [![license](https://img.shields.io/github/license/cbaggers/Fuse.Firebase.svg?maxAge=2592000)](https://github.com/cbaggers/Fuse.Firebase/blob/master/LICENSE)
 [![Build Status](https://travis-ci.org/fuse-compound/Fuse.Firebase.svg?branch=master)](https://travis-ci.org/fuse-compound/Fuse.Firebase)
 
