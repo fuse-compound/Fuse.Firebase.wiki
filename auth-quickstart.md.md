@@ -1,5 +1,3 @@
-# Getting up and running with the Example Project
-
 Using Firebase with Fuse can be a little daunting to set up at first as there appears to be a lot of moving parts. However it's not to bad once you have run through the process once so what we will do is take the included example and go through setting it up with your own firebase account.
 
 ## The Goal
